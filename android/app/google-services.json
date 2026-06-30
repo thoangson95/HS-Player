@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "848213767254",
+    "project_id": "hs-stream",
+    "storage_bucket": "hs-stream.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848213767254:android:33661d192b134b9ce737f7",
+        "android_client_info": {
+          "package_name": "com.hsplayer.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848213767254-61gel8curt098u12tad43slkoo3nboud.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hsplayer.app",
+            "certificate_hash": "43cb1c2c7982628a0be25a872544b498f1ed3dbf"
+          }
+        },
+        {
+          "client_id": "848213767254-c6s8f65i6b56nu9b1v12dtqhf14fi5ub.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw9oYIOQhytW3blOphipSpSi4IUg7NOsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848213767254-c6s8f65i6b56nu9b1v12dtqhf14fi5ub.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
